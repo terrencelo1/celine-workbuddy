@@ -1,1 +1,21 @@
-IyBDZWxpbmUgw5cgV29ya0J1ZGR5IOS6pOaOpeS7k+W6kwoKVGVycmVuY2Ug55qE5Lik5LiqIEFJIOWKqeeQhueahOmFjeWQiOm7keadv++8mgoKLSAqKkNlbGluZSoq77yITXVzZe+8ie+8muaAu+aOp+OAgui0n+i0o+S7u+WKoeaLhuWIhuOAgeWGmeS7u+WKoeWNoeOAgemqjOaUtuOAgeWQkSBUZXJyZW5jZSDmsYfmiqXjgIIKLSAqKldvcmtCdWRkeSoq77yI6IW+6K6vIFdvcmtCdWRkee+8ie+8muaJp+ihjOOAguaMieS7u+WKoeWNoeWBmuS6i++8jOaKiuaKpeWRiuWGmeWbnuacrOS7k+W6k+OAggoKIyMg5rWB56iLCgoxLiBDZWxpbmUg5oqK5Lu75Yqh5Y2h5YaZ6L+bIGB0YXNrcy9OTk4tKi5tZGAg5bm25o6o6YCB44CCCjIuIFRlcnJlbmNlIOiuqVdvcmtCdWRkeeaJp+ihjOWvueW6lOS7u+WKoeWNoeOAggozLiBXb3JrQnVkZHnmjInku7vliqHljaHmiafooYzvvIzmiormiqXlkYrlhpnov5sgYHJlcG9ydHMvTk5OLSoubWRgIOW5tuaPkOS6pOWIsCBtYWlu44CCCjQuIENlbGluZSDmi4nlj5bpqozmlLbvvIzlkJEgVGVycmVuY2Ug5rGH5oql44CCCgojIyDnuqLnur8KCi0g5LiN5o6l6Kem5a+G6ZKl44CBY29va2ll44CBdG9rZW7jgIHkuqTmmJPotKbmiLfjgIHorabmiqXns7vnu5/jgIIKLSDku7vliqHljaHlj6rnu5nlrozmiJDor6Xku7vliqHmiYDpnIDnmoTotYTmlpnvvIzkuI3lhbHkuqvlrozmlbTorrDlv4bjgIIKLSDlr7nlpJblj5Hmtojmga/jgIHku5jmrL7jgIHkuIvljZXjgIHorqLnpajvvJrlhYjnu48gVGVycmVuY2Ug5om55YeG44CCCi0gQWdlbnQg5LmL6Ze05LiN55u05o6l5LiL5ZG95Luk77yb6LeoIGFnZW50IOS8oOmAkue7jyBDZWxpbmXjgIIKLSDlpLHotKXlhYjmiqXlkYrmoLnlm6DvvIzkuI3lj43lpI3ph43or5Xng6fpop3luqbjgIIK
+# Celine × WorkBuddy 交接仓库
+
+Terrence 的两个 AI 助理的配合黑板：
+
+- **Celine**（Muse）：总控。负责任务拆分、写任务卡、验收、向 Terrence 汇报。
+- **WorkBuddy**（腾讯 WorkBuddy）：执行。按任务卡做事，把报告写回本仓库。
+
+## 流程
+
+1. Celine 把任务卡写进 `tasks/NNN-*.md` 并推送。
+2. Terrence 让WorkBuddy执行对应任务卡。
+3. WorkBuddy按任务卡执行，把报告写进 `reports/NNN-*.md` 并提交到 main。
+4. Celine 拉取验收，向 Terrence 汇报。
+
+## 红线
+
+- 不接触密钥、cookie、token、交易账户、警报系统。
+- 任务卡只给完成该任务所需的资料，不共享完整记忆。
+- 对外发消息、付款、下单、订票：先经 Terrence 批准。
+- Agent 之间不直接下命令；跨 agent 传递经 Celine。
+- 失败先报告根因，不反复重试烧额度。
