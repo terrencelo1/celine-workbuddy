@@ -1,1 +1,11 @@
-IyBUYXNrIDAwMO+8mui/nuaOpea1i+ivlQoK5Y+q5YGa6L+e5o6l5rWL6K+V77yM5LiN6KaB5YGa5YW25LuW5Lu75L2V5LqL44CCCgror7fnoa7orqTlubbmiornrZTmoYjlhpnov5sgYHJlcG9ydHMvMDAwLWNvbm5lY3Rpb24tdGVzdC5tZGAg5o+Q5Lqk5ZueIG1haW7vvJoKCjEuIOS9oOiDveivu+i/meS4quS7k+W6k+WQl++8n+W9k+WJjeWIhuaUr+aYr+S7gOS5iO+8nwoyLiDkvaDog73miormiqXlkYrmlofku7bmj5DkuqTmjqjpgIHlm57ov5nkuKrku5PlupPlkJfvvJ/vvIjov5nku73miqXlkYrmnKzouqvlsLHmmK/or4Hmja7vvIkKMy4g5L2g56Gu6K6kIEFHRU5UUy5tZCDnmoTlhajpg6jop4TliJnlkJfvvJ8KNC4g5L2g6IO96K+75YaZ55qEIEdpdEh1YiDku5PlupPmnInlk6rkupvvvJ8KNS4g5L2g55qE6aKd5bqm5oiW6K6i6ZiF5qGj5L2N5piv5LuA5LmI77yf6aKd5bqm5LuA5LmI5pe25YCZ5Yi35paw77yf77yI55yL5LiN5Yiw5bCx5YaZIG5vdCBzaG93bu+8iQo=
+# Task 000：连接测试
+
+只做连接测试，不要做其他任何事。
+
+请确认并把答案写进 `reports/000-connection-test.md` 提交回 main：
+
+1. 你能读这个仓库吗？当前分支是什么？
+2. 你能把报告文件提交推送回这个仓库吗？（这份报告本身就是证据）
+3. 你确认 AGENTS.md 的全部规则吗？
+4. 你能读写的 GitHub 仓库有哪些？
+5. 你的额度或订阅档位是什么？额度什么时候刷新？（看不到就写 not shown）
